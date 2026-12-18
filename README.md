@@ -1,156 +1,159 @@
-# Python Programming – Unit 5 Practical
+# 🐍 Python Programming – Practical Repository
 
-**Name:** Kunal Kumar Sinha  
-**Roll Number:** RU-25-10727  
-**Unit:** 5  
-**Language:** Python
+<p align="center">
+  <img src="https://img.shields.io/badge/Language-Python-blue?style=for-the-badge&logo=python&logoColor=white" />
+  <img src="https://img.shields.io/badge/Status-Active-success?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Academic-B.Tech-orange?style=for-the-badge" />
+</p>
 
-## 📌 Overview
+## 👨‍🎓 Student Information
 
-This repository contains Python practical programs based on data analysis, data cleaning, statistical calculations, and data visualization using Python libraries.
-
-## 🛠️ Technologies & Libraries Used
-
-- Python 3
-- Pandas – Data manipulation and analysis
-- NumPy – Numerical calculations
-- Matplotlib – Data visualization
-- OS – File path management (built-in Python module)
-
-## 📂 Project Structure
-
-```text
-Unit_5/
-│
-├── Q5_1.py
-├── Q5_2.py
-├── bar_chart.png
-├── pie_chart.png
-├── histogram.png
-└── README.md
-```
-
-## 🧪 Practical 5.1 – Sales Data Analysis
-
-**File:** `Q5_1.py`
-
-### Objectives
-
-- Create a sales dataset using Pandas.
-- Add duplicate records.
-- Remove duplicate records.
-- Handle missing values using median.
-- Calculate total sales using Series arithmetic.
-- Access data using `loc` and `iloc`.
-- Perform region-wise and category-wise grouping.
-- Generate statistical descriptions using `describe()`.
-
-### Libraries
-
-```python
-import pandas as pd
-import numpy as np
-```
-
-### Execution
-
-```bash
-python Q5_1.py
-```
-
-## 📊 Practical 5.2 – Student Performance Analysis
-
-**File:** `Q5_2.py`
-
-### Objectives
-
-- Create a student performance dataset.
-- Calculate total marks and percentages.
-- Assign grades based on student percentages.
-- Calculate subject-wise average marks.
-- Analyze grade distribution.
-- Generate graphical representations.
-
-### Libraries
-
-```python
-import pandas as pd
-import matplotlib.pyplot as plt
-import os
-```
-
-### Graphs Generated
-
-**1. Bar Chart – Average Marks per Subject**
-
-Displays the average marks obtained in Python, Java, Maths, English, and Science.
-
-![Bar Chart](bar_chart.png)
-
-**2. Pie Chart – Grade Distribution**
-
-Displays the percentage distribution of student grades.
-
-![Pie Chart](pie_chart.png)
-
-**3. Histogram – Student Percentage Distribution**
-
-Displays the frequency distribution of student percentages.
-
-![Histogram](histogram.png)
-
-### Execution
-
-```bash
-python Q5_2.py
-```
-
-## ⚙️ Installation and Setup
-
-### Step 1: Install Python
-
-Download Python from:
-
-https://www.python.org/downloads/
-
-### Step 2: Install Required Libraries
-
-Open the VS Code terminal and execute:
-
-```bash
-pip install pandas numpy matplotlib
-```
-
-### Step 3: Run the Programs
-
-Run the programs separately:
-
-```bash
-python Q5_1.py
-```
-
-```bash
-python Q5_2.py
-```
-
-## 🎯 Learning Outcomes
-
-After completing these practicals, the following concepts are understood:
-
-- DataFrames and Series in Pandas.
-- Data cleaning and preprocessing.
-- Handling missing and duplicate values.
-- Data grouping and aggregation.
-- Statistical analysis.
-- Data visualization using Matplotlib.
-- Bar charts, pie charts, and histograms.
-
-## 👨‍💻 Author
-
-**Kunal Kumar Sinha**  
-B.Tech – Computer Science & Engineering  
-Roll Number: RU-25-10727
+| Details | Information |
+|---|---|
+| **Name** | Kunal Kumar Sinha |
+| **Roll Number** | RU-25-10727 |
+| **Course** | B.Tech – Computer Science & Engineering |
+| **Subject** | Python Programming |
+| **Programming Language** | Python |
+| **IDE** | Visual Studio Code |
 
 ---
 
-*Python Programming – Unit 5 Practical Work*
+## 📌 About This Repository
+
+Welcome to my Python Programming Practical Repository!
+
+This repository contains my Python programming practical assignments, programs, implementations, and outputs completed as part of my academic coursework.
+
+The repository is organized unit-wise to make programs easy to understand, execute, maintain, and access.
+
+It covers Python fundamentals, programming concepts, data handling, file operations, data analysis, and data visualization.
+
+## 📂 Repository Structure
+
+```text
+PYTHON_PROGRAMMING/
+│
+├── Unit_1/
+│   └── Python Practical Programs
+│
+├── Unit_2/
+│   └── Python Practical Programs
+│
+├── Unit_3/
+│   └── Python Practical Programs
+│
+├── Unit_4/
+│   ├── Q4_1.py
+│   ├── Q4_2.py
+│   ├── audit.txt
+│   ├── server.log
+│   ├── report.txt
+│   ├── students.csv
+│   ├── students.json
+│   ├── students.xml
+│   └── report.html
+│
+└── Unit_5/
+    ├── Q5_1.py
+    ├── Q5_2.py
+    ├── bar_chart.png
+    ├── pie_chart.png
+    ├── histogram.png
+    └── README.md
+```
+
+## 📚 Practical Units
+
+### Unit 1 – Python Fundamentals
+
+Contains practical exercises and programs related to foundational Python programming concepts.
+
+### Unit 2 – Python Programming Concepts
+
+Contains practical exercises and implementations of Python programming concepts.
+
+### Unit 3 – Advanced Python Concepts
+
+Contains practical programs and implementations covered in the third unit.
+
+### Unit 4 – File Handling and Data Processing
+
+**Practical 4.1 – Server Log Analysis**
+
+- Creating and reading server log files.
+- Counting INFO, WARNING, and ERROR messages.
+- Finding frequently occurring words.
+- Generating server analysis reports.
+- Recording execution timestamps.
+
+**Practical 4.2 – Student Data Analysis**
+
+- Creating student datasets.
+- Reading and processing CSV files.
+- Calculating mean, minimum, and maximum marks.
+- Performing branch-wise grouping.
+- Filtering student records.
+- Exporting data into JSON and XML.
+- Generating an HTML performance report.
+
+**Technologies:** CSV, JSON, XML, HTML, Python File Handling.
+
+### Unit 5 – Data Analysis and Visualization
+
+**Practical 5.1 – Sales Data Analysis**
+
+- Creating sales datasets using Pandas.
+- Removing duplicate records.
+- Handling missing values using median.
+- Calculating total sales.
+- Accessing data using `loc` and `iloc`.
+- Performing region-wise and category-wise analysis.
+- Generating statistical descriptions.
+
+**Libraries:** Pandas, NumPy.
+
+**Practical 5.2 – Student Performance Analysis**
+
+- Creating student performance datasets.
+- Calculating total marks and percentages.
+- Assigning grades based on percentages.
+- Calculating subject-wise averages.
+- Analyzing grade distribution.
+- Creating graphical representations.
+
+**Libraries:** Pandas, Matplotlib.
+
+
+## 🛠️ Technologies Used
+
+| Technology | Application |
+|---|---|
+| Python 3 | Core programming language |
+| Pandas | Data manipulation and analysis |
+| NumPy | Numerical computations |
+| Matplotlib | Data visualization |
+| CSV | Tabular data storage |
+| JSON | Structured data storage |
+| XML | Structured data representation |
+| HTML | Report generation |
+| VS Code | Development environment |
+| Git & GitHub | Version control and project hosting |
+
+
+
+## 🎯 Learning Outcomes
+
+Through these practical assignments, I aim to develop skills in:
+
+- Python programming and problem-solving.
+- Working with Python libraries.
+- File handling and data processing.
+- Data cleaning and preprocessing.
+- Statistical calculations.
+- Data analysis using Pandas and NumPy.
+- Data visualization using Matplotlib.
+- Generating reports in different file formats.
+- Managing projects using Git and GitHub.
+
+
